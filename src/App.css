@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* VIDEO DE FONDO */
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+#bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+}
+
+/* Capa oscura transparente */
+.video-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* Texto sobre el video */
+.overlay {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  color: white;
+  font-size: 1.2rem;
+  z-index: 2;
+  max-width: 400px;
+}
+
+/* Título */
+.titulo-principal {
+  text-align: center;
+  color: white;
+  margin-top: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Contenedor login */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  position: relative;
+  z-index: 2;
+}
+
+.login-box {
+  width: 400px;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(5px);
+  border-radius: 15px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+.login-box h2 {
+  text-align: center;
+}
+
+.login-box p {
+  text-align: center;
+}
+
+input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btn-crear {
+  background: #666;
+  color: white;
+}
+
+.error {
+  color: #ff6b6b;
+  text-align: center;
+}
